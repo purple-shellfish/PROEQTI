@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ჩემი სია – Alive</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-potato">🥔</span>
+        <span class="logo-text">ALIVE</span>
+      </a>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+      <nav>
+        <ul id="nav-menu">
+          <li><a href="index.html">მთავარი</a></li>
+          <li><a href="explore.html">მოდი ნახე</a></li>
+          <li><a href="about.html">ჩვენ შესახებ</a></li>
+          <li><a href="mybucketlist.html" class="active">ჩემი სია</a></li>
+          <li><a href="login.html">შესვლა</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <div class="page-banner">
+      <h1>ჩემი ცხოვრების გეგმა </h1>
+      <p>ეს ის ადგილები და გამოცდილებებია, რომლებიც სიცოცხლეში უნდა გამოსცადო.</p>
+    </div>
+
+    <section style="background:white; padding: 2rem 2rem;">
+      <div class="section-inner">
+        <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem; margin-bottom:1rem;">
+          <div>
+            <h2 style="font-family:'Playfair Display',serif; font-size:1.4rem; color:var(--dark);">პროგრესი</h2>
+            <p style="color:var(--muted); font-size:0.9rem;" id="progress-label">0 / 12 გაკეთებულია</p>
+          </div>
+          <div style="font-size:1.8rem;" id="progress-emoji"></div>
+        </div>
+        <div style="height:10px; background:rgba(74,158,127,0.12); border-radius:10px; overflow:hidden;">
+          <div id="progress-bar" style="height:100%; width:0%; background:linear-gradient(90deg,#4a9e7f,#7bbfac); border-radius:10px; transition:width 0.5s ease;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!--გეგმა -->
+    <section>
+      <div class="section-inner">
+        <div class="bucket-list" id="bucket-list">
+
+          <div class="bucket-item pending" data-id="1">
+            <div class="bucket-info">
+              <h3>თოკით ხტომა</h3>
+              <p>ხიდიდან ხტომა, გამოსცადე ცხოვრება 3 წამში</p>
+            </div>
+            <div class="bucket-check">✓</div>
+          </div>
+
+          <div class="bucket-item pending" data-id="2">
+            <div class="bucket-info">
+              <h3>მთის მწვერვალზე</h3>
+              <p>ლაშქრობა ნებისმიერი მაღალი მთის მწვერვალამდე — კავკასიონი, ალპები</p>
+            </div>
+            <div class="bucket-check">✓</div>
+          </div>
+
+          <div class="bucket-item pending" data-id="3">
+            <span class="bucket-emoji">🗾</span>
+            <div class="bucket-info">
+              <h3>საქართველოს ყველა ლაშქრობის ადგილი</h3>
+              <p>თუშეთი, სვანეთი, ხევსურეთი, ბაკურიანი, გუდაური — ყველა</p>
+            </div>
+            <div class="bucket-check">✓</div>
+          </div>
+
+          <div class="bucket-item pending" data-id="4">
+            <div class="bucket-info">
+              <h3>საკურა</h3>
+              <p>მარტსა და აპრილში ვარდისფერი ბაღები და ქუჩები</p>
+            </div>
+            <div class="bucket-check">✓</div>
+          </div>
+
+          <div class="bucket-item pending" data-id="5">
+             <div class="bucket-info">
+              <h3>კარნავალი ბრაზილიაში</h3>
+              <p>რიოში მუსიკით და ფერადი გარემოთი სიცოცხლის ზეიმი</p>
+            </div>
+            <div class="bucket-check">✓</div>
+          </div>
+
+          <div class="bucket-item pending" data-id="8">
+              <div class="bucket-info">
+              <h3>ზვიგენებთან ყვინთვა</h3>
+              <p>ოკეანეში ცურვა ზვიგენების გვერდით </p>
+            </div>
+            <div class="bucket-check">✓</div>
+          </div>
+
+          <div class="bucket-item pending" data-id="9">
+               <div class="bucket-info">
+              <h3>ფრენა ვიცი ეე!</h3>
+              <p>4000 მეტრიდან ნახტომი. შეირძენი როგორია ფრენა</p>
+            </div>
+            <div class="bucket-check"> </div>
+          </div>
+
+        </div>
+
+        <div style="text-align:center; margin-top:2.5rem;">
+          <a href="explore.html" class="btn btn-outline">+ ახლის დამატება</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <span class="footer-logo">🥔 ALIVE</span>
+    <p>ოცნებები, რომლებიც ჯერ კიდევ გელოდება</p>
+    <p style="margin-top:0.5rem;"><a href="explore.html">მოდი ნახე</a> · <a href="index.html">მთავარი</a></p>
+  </footer>
+
+  <div id="toast"></div>
+  <script src="main.js"></script>
+</body>
+</html>

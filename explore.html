@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>დაინახე სამყარო – Alive</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-potato">🥔</span>
+        <span class="logo-text">ALIVE</span>
+      </a>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+      <nav>
+        <ul id="nav-menu">
+          <li><a href="index.html">მთავარი</a></li>
+          <li><a href="explore.html" class="active">მოდი ნახე</a></li>
+          <li><a href="about.html">ჩვენ შესახებ</a></li>
+          <li><a href="mybucketlist.html">ჩემი სია</a></li>
+          <li><a href="login.html">შესვლა</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <div class="page-banner">
+      <h1>დაინახე სამყარო 🌍</h1>
+      <p>ყველაფერი, რისი გაკეთებაც ღირს სანამ ცოცხალი ხარ — ადგილები, გამოცდილებები, ემოციები.</p>
+    </div>
+
+    <section>
+      <div class="section-inner">
+
+        <!-- FILTER BAR -->
+        <div class="filter-bar" id="filter-bar">
+          <button class="filter-btn active" data-filter="all">ყველა</button>
+          <button class="filter-btn" data-filter="adventure">თავგადასავალი</button>
+          <button class="filter-btn" data-filter="nature">ბუნება</button>
+          <button class="filter-btn" data-filter="culture">ქვეყნის ტრადიციები</button>
+          <button class="filter-btn" data-filter="sport">სპორტი</button>
+          <button class="filter-btn" data-filter="travel">მოგზაურობა</button>
+        </div>
+
+        <!-- CARDS GRID -->
+        <div class="card-grid" id="explore-grid">
+
+          <article class="card" data-category="adventure">
+            <div class="card-img-placeholder" style="background: linear-gradient(135deg, #c5e8d9, #7ec4a8);">🪂</div>
+            <div class="card-body">
+              <span class="card-tag">თავგადასავალი</span>
+              <h3>ფრენა ვიცი ეე!</h3>
+              <p>4000 მეტრის სიმაღლიდან ჩამოცვენა. საუკეთესო გზა შეიგრძნო ადრენალინი. მთავარია გადადგა პირველი ნაბიჯი.</p>
+              <button class="btn btn-outline" style="margin-top:0.8rem; font-size:0.82rem; padding:7px 18px;" onclick="addToList('ფრენა ვიცი ეე!')">+ ჩემს სიაში დამატება</button>
+            </div>
+          </article>
+
+          <article class="card" data-category="adventure">
+            <div class="card-img-placeholder" style="background: linear-gradient(135deg, #d0eaf5, #7ab8e0);">🪢</div>
+            <div class="card-body">
+              <span class="card-tag">თავგადასავალი</span>
+              <h3>თოკით ნახტომი</h3>
+              <p>ხიდიდან ხტომა — 3 წამი, რომელიც ცხოვრებაში აუცილებლად უნდა გამოსცადო.</p>
+              <button class="btn btn-outline" style="margin-top:0.8rem; font-size:0.82rem; padding:7px 18px;" onclick="addToList('თოკით ხტომა')">+ ჩემს სიაში დამატება</button>
+            </div>
+          </article>
+
+          <article class="card" data-category="nature">
+            <div class="card-img-placeholder" style="background: linear-gradient(135deg, #f7e0b0, #f4c04a);">🌸</div>
+            <div class="card-body">
+              <span class="card-tag">ბუნება</span>
+              <h3>საკურა</h3>
+              <p>მარტსა და აპრილში ვარდისფერი ყვავილებით სავსე პარკები.</p>
+              <button class="btn btn-outline" style="margin-top:0.8rem; font-size:0.82rem; padding:7px 18px;" onclick="addToList('საკურა')">+ ჩემს სიაში დამატება</button>
+            </div>
+          </article>
+
+          <article class="card" data-category="travel">
+            <div class="card-img-placeholder" style="background: linear-gradient(135deg, #f5c6a0, #e87d3e);">🏜️</div>
+            <div class="card-body">
+              <span class="card-tag">მოგზაურობა</span>
+              <h3>ამერიკის ველური კანიონები</h3>
+              <p>გრანდ კანიონი, ბრაის კანიონი — კოლონიზაციას გადარჩენილი ბუნების ნაწილი.</p>
+              <button class="btn btn-outline" style="margin-top:0.8rem; font-size:0.82rem; padding:7px 18px;" onclick="addToList('კანიონები')">+ ჩემს სიაში დამატება</button>
+            </div>
+          </article>
+
+          <article class="card" data-category="culture">
+            <div class="card-img-placeholder" style="background: linear-gradient(135deg, #f5b8b8, #e06060);"></div>
+            <div class="card-body">
+              <span class="card-tag">ქვეყნის ტრადიციები</span>
+              <h3>კარნავალი</h3>
+              <p>რიოს სცენების გაცოცხლება მუსიკით, ცეკვებითა და ფერადი გარემოთი.</p>
+              <button class="btn btn-outline" style="margin-top:0.8rem; font-size:0.82rem; padding:7px 18px;" onclick="addToList('კარნავალი')">+ ჩემს სიაში დამატება</button>
+            </div>
+          </article>
+
+          <article class="card" data-category="sport">
+            <div class="card-img-placeholder" style="background: linear-gradient(135deg, #b8d8f5, #5a9fd4);">🏄</div>
+            <div class="card-body">
+              <span class="card-tag">სპორტი</span>
+              <h3>სერფინგი</h3>
+              <p>ტალღით სრიალი და ზღვის სიოს შეგრძნება. ბედნიერების შეგრძნება მათთვის ვისაც უყვარს სიახლეების შეცნობა ან უბრალოდ წყალში ყოფნა.</p>
+              <button class="btn btn-outline" style="margin-top:0.8rem; font-size:0.82rem; padding:7px 18px;" onclick="addToList('სერფინგი')">+ ჩემს სიაში დამატება</button>
+            </div>
+          </article>
+
+          <article class="card" data-category="sport">
+            <div class="card-img-placeholder" style="background: linear-gradient(135deg, #c5dfc5, #5a9e5a);">🏃</div>
+            <div class="card-body">
+              <span class="card-tag">სპორტი</span>
+              <h3>მარათონის გარბენა</h3>
+              <p>42 კმ — შეიგრძენი მომენტი და გახსოვდეს რომ ეს შეჯიბრი არ არის!.</p>
+              <button class="btn btn-outline" style="margin-top:0.8rem; font-size:0.82rem; padding:7px 18px;" onclick="addToList('მარათონი')">+ ჩემს სიაში დამატება</button>
+            </div>
+          </article>
+
+          <article class="card" data-category="adventure">
+            <div class="card-img-placeholder" style="background: linear-gradient(135deg, #c5e0e0, #4ea8a8);">🤿</div>
+            <div class="card-body">
+              <span class="card-tag">თავგადასავალი</span>
+              <h3>ზვიგენებთან ცურვა</h3>
+              <p>ღია ოკეანეში ზვიგენებთან მადლივებსა და სამხრეთ აფრიკაში.</p>
+              <button class="btn btn-outline" style="margin-top:0.8rem; font-size:0.82rem; padding:7px 18px;" onclick="addToList('ზვიგენებთან ცურვა')">+ ჩემს სიაში დამატება</button>
+            </div>
+          </article>
+
+          <article class="card" data-category="nature">
+            <div class="card-img-placeholder" style="background: linear-gradient(135deg, #d5c5e8, #8a62c8);">🌋</div>
+            <div class="card-body">
+              <span class="card-tag">ბუნება</span>
+              <h3>ჩრდილოეთის ნათება</h3>
+              <p>ნახე ფერების ცეკვა ზამთრის ცაზე ნორვეგიასა და ისლანდიაში.</p>
+              <button class="btn btn-outline" style="margin-top:0.8rem; font-size:0.82rem; padding:7px 18px;" onclick="addToList('ჩრდილოეთის ნათება')">+ ჩემს სიაში დამატება</button>
+            </div>
+          </article>
+
+          <article class="card" data-category="adventure">
+            <div class="card-img-placeholder" style="background: linear-gradient(135deg, #d0f0d0, #5db85d);">🧗</div>
+            <div class="card-body">
+              <span class="card-tag">თავგადასავალი</span>
+              <h3>ჩანჩქრიდან ნახტომი</h3>
+              <p>თუ გინდა წამიერად შეიგრძნო როგორია იყო ცოცხალი და გარისკო ყოველივე სცადე რატომაც არა...</p>
+              <button class="btn btn-outline" style="margin-top:0.8rem; font-size:0.82rem; padding:7px 18px;" onclick="addToList('ჩანჩქრიდან ნახტომი')">+ ჩემს სიაში დამატება</button>
+            </div>
+          </article>
+
+          <article class="card" data-category="travel">
+            <div class="card-img-placeholder" style="background: linear-gradient(135deg, #f0dcc0, #c8943e);">🏔️</div>
+            <div class="card-body">
+              <span class="card-tag">მოგზაურობა</span>
+              <h3>ლაშქრობის ადგილები</h3>
+              <p>თუშეთი, სვანეთი, ხევსურეთი — ქვეყნის ყველაზე ლამაზი ბილიკები შინ გელოდება საქართველოში.</p>
+              <button class="btn btn-outline" style="margin-top:0.8rem; font-size:0.82rem; padding:7px 18px;" onclick="addToList('ლაშქრობები')">+ ჩემს სიაში დამატება</button>
+            </div>
+          </article>
+
+          <article class="card" data-category="adventure">
+            <div class="card-img-placeholder" style="background: linear-gradient(135deg, #c0dce8, #3e94c8);">🏊</div>
+            <div class="card-body">
+              <span class="card-tag">თავგადასავალი</span>
+              <h3>კლდიდან ზღვაში ხტომა</h3>
+              <p>კრეტა ან გონიო — ლურჯ წყალში ხტომა თავისუფლების განსაცდელად. არ სცადო თუ არ იცი ცურვა lol.</p>
+              <button class="btn btn-outline" style="margin-top:0.8rem; font-size:0.82rem; padding:7px 18px;" onclick="addToList('კლდიდან ხტომა ზღვაში')">+ ჩემს სიაში დამატება</button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <span class="footer-logo">🥔 ALIVE</span>
+    <p>ოცნებები, რომლებიც ჯერ კიდევ გელოდება</p>
+    <p style="margin-top:0.5rem;"><a href="about.html">ჩვენ შესახებ</a> · <a href="index.html">მთავარი</a></p>
+  </footer>
+
+  <div id="toast"></div>
+  <script src="main.js"></script>
+</body>
+</html>
